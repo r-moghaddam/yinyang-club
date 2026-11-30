@@ -8,7 +8,7 @@ body {
   font-family: "Roboto", system-ui, Arial, sans-serif;
   font-size: 1rem;
   line-height: 1.6;
-  color: #1c1c1c;
+  color: #2e1f26;
   background: #fff;
 }
 
@@ -21,7 +21,7 @@ img {
 h1,h2 {
   font-family: "Roboto", system-ui, Arial, sans-serif;
   line-height: 1.15;
-  color: #1f3d2e;
+  color: #5a2a42;
   margin: 0 0 1rem;
 }
 
@@ -81,7 +81,7 @@ a {
   font-family: "Roboto", system-ui, Arial, sans-serif;
   font-size: 1.50rem;
   font-weight: 800;
-  color: #1f3d2e;
+  color: #5a2a42;
   text-decoration: none;
 }
 
@@ -102,14 +102,14 @@ a {
   font-weight: 700;
   text-align: center;
   text-decoration: none;
-  color: #1c1c1c;
-  background: #eef2ec;
-  border: 2px solid #c7d7cf;
+  color: #2e1f26;
+  background: #fdf0f4;
+  border: 2px solid #f2c6d5;
   border-radius: 0.5rem;
 }
 
 .menu a:hover,.menu a:focus-visible,.menu li:first-child a {
-  border-color: #e0a82e;
+  border-color: #d9779c;
 }
 
 /* Les boutons */
@@ -136,38 +136,38 @@ a {
 }
 
 .bouton_principal {
-  background: #e0a82e;
-  color: #1f3d2e;
+  background: #b5577f;
+  color: #fff;
 }
 
 .bouton_principal:hover {
-  background: #f0c460;
+  background: #8f3d62;
 }
 
 .bouton_secondaire {
   background: transparent;
-  color: #fff;
-  border-color: #fff;
+  color: #5a2a42;
+  border-color: #5a2a42;
 }
 
 .bouton_secondaire:hover {
-  background: #fff;
-  color: #1f3d2e;
+  background: #5a2a42;
+  color: #fff;
 }
 
 .bouton_vert {
-  background: #2f5d46;
+  background: #b5577f;
   color: #fff;
 }
 
 .bouton_vert:hover {
-  background: #1f3d2e;
+  background: #8f3d62;
 }
 
 /* Présentation du club */
 .cat {
   display: grid;
-  background: #1f3d2e;
+  background: #f7d6e2;
 }
 
 .cat_texte {
@@ -175,7 +175,7 @@ a {
   align-items: center;
   padding-block: 2.5rem;
   padding-inline: 1.25rem;
-  color: #fff;
+  color: #5a2a42;
 }
 
 .cat_texte .cat_contenu {
@@ -183,7 +183,7 @@ a {
 }
 
 .cat h1 {
-  color: #fff;
+  color: #5a2a42;
 }
 
 .cat_surtitre {
@@ -192,7 +192,7 @@ a {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #e0a82e;
+  color: #b5577f;
 }
 
 .cat_intro {
@@ -205,17 +205,17 @@ a {
   width: 100%;
   height: 15rem;
   object-fit: cover;
-  background: #b9c8bb;
+  background: #ecc3d2;
 }
 
 /* Les sections */
 .section {
   padding-block: 2.5rem;
-  border-bottom:#c7d7cf 2px solid;
+  border-bottom:#f2c6d5 2px solid;
 }
 
 .section_clair {
-  background: #eef2ec;
+  background: #fdf0f4;
 }
 
 /* Histoire*/
@@ -229,7 +229,7 @@ a {
 .horaires {
   padding: 1.5rem;
   background: #fff;
-  border: 1px solid #9aad9a;
+  border: 1px solid #e8b4c7;
   border-radius: 1rem;
 }
 
@@ -246,7 +246,7 @@ a {
 .horaires address {
   margin-top: 1.5rem;
   font-size: 0.8rem;
-  color: #6d7b6d;
+  color: #8a6a78;
 }
 
 /* Tableau des horaires */
@@ -279,26 +279,26 @@ table.liste_horaires .heures {
 .tableau table {
   width: 100%;
   border-collapse: collapse;
-  background: #fafefb;
+  background: #fffafc;
   font-size: 0.9rem;
 }
 
 .tableau caption {
   padding-bottom: 0.9rem;
   text-align: left;
-  color: #617161;
+  color: #8a6a78;
 }
 
 .tableau th,.tableau td {
   padding: 1rem;
-  border: 1px solid #d3d9d3;
+  border: 1px solid #f0d3dd;
   text-align: left;
 }
 
 .tableau th {
-  background: #daeadd;
+  background: #fbdbe6;
   font-weight: 700;
-  color: #1f3d2e;
+  color: #5a2a42;
 }
 
 .tableau th:last-child,.tableau td.prix {
@@ -320,7 +320,7 @@ table.liste_horaires .heures {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  background: #b9c8bb;
+  background: #ecc3d2;
   border-radius: 0.5rem;
 }
 
@@ -354,9 +354,9 @@ table.liste_horaires .heures {
 .reservation input,.reservation select,.reservation textarea {
   width: 100%;
   padding: 0.5rem 0.8rem;
-  color: #1c1c1c;
+  color: #2e1f26;
   background: #fff;
-  border: 1px solid #7f8a82;
+  border: 1px solid #b08a9a;
   border-radius: 0.5rem;
 }
 
@@ -370,7 +370,7 @@ table.liste_horaires .heures {
 
 /* Pied de page */
 .pied {
-  background: #1f3d2e;
+  background: #5a2a42;
   color: #fff;
   font-size: 0.9rem;
 }
@@ -378,7 +378,7 @@ table.liste_horaires .heures {
 .pied h2 {
   margin-bottom: 0.75rem;
   font-size: 1.2rem;
-  color: #e0a82e;
+  color: #d9779c;
 }
 
 .pied .pied_logo {
@@ -398,7 +398,7 @@ table.liste_horaires .heures {
 }
 
 .pied_bloc p:last-of-type {
-  color: #b9c8bb;
+  color: #ecc3d2;
 }
 
 .pied a {
@@ -409,7 +409,7 @@ table.liste_horaires .heures {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  background: #3a6650;
+  background: #7a3d5c;
   border-radius: 0.75rem;
 }
 
@@ -424,7 +424,7 @@ table.liste_horaires .heures {
 
 .pied table.liste_horaires .jours {
   font-weight: 400;
-  color: #dfe6e0; 
+  color: #f3dbe5; 
 }
 .pied_bas {
   display: flex;
@@ -432,7 +432,7 @@ table.liste_horaires .heures {
   align-items: flex-start;
   gap: 0.5rem 1.5rem;
   padding-block: 1rem;
-  border-top: 1px solid #10241a;
+  border-top: 1px solid #43192f;
   font-size: 0.8rem;
 }
 
@@ -449,14 +449,14 @@ table.liste_horaires .heures {
 }
 
 .pied_bas a {
-  color: #f0c460;
+  color: #f7b8cf;
 }
 
 /* Page mentions légales */
 .page_texte {
   min-height: 55vh;
   padding-block: 3rem;
-  background-color: #e5f5ed;
+  background-color: #fdeef3;
 }
 
 .page_texte_contenu {
@@ -532,7 +532,7 @@ table.liste_horaires .heures {
   }
 
   .menu a:hover,.menu a:focus-visible,.menu li:first-child a {
-    border-bottom-color: #e0a82e;
+    border-bottom-color: #d9779c;
   }
 
   .cat {
@@ -639,63 +639,63 @@ table.liste_horaires .heures {
 /* Thème sombre */
 @media (prefers-color-scheme: dark) {
   body {
-    color: #e8ede9;
-    background: #121a15;
+    color: #f5e6ec;
+    background: #1f1419;
   }
 
   h1, h2, .logo {
-    color: #f0c460;
+    color: #f7b8cf;
   }
 
   .entete {
-    background: #121a15;
+    background: #1f1419;
   }
 
   .menu a {
-    color: #e8ede9;
+    color: #f5e6ec;
   }
 
   .section {
-    border-bottom-color: #2f4a3b;
+    border-bottom-color: #4a2c3a;
   }
 
   .section_clair,.page_texte {
-    background: #1a241e;
+    background: #2a1b22;
   }
 
   .horaires {
-    background: #1a241e;
-    border-color: #3a5a47;
+    background: #2a1b22;
+    border-color: #5c3a4a;
   }
 
   .horaires address,.tableau caption {
-    color: #a9b8ab;
+    color: #c9a9b7;
   }
 
   .tableau table {
-    background: #1a241e;
+    background: #2a1b22;
   }
 
   .tableau th {
-    background: #25382d;
-    color: #f0c460;
+    background: #3a2430;
+    color: #f7b8cf;
   }
 
   .tableau th,.tableau td {
-    border-color: #3a4a3f;
+    border-color: #4a3440;
   }
 
   .reservation input,.reservation select,.reservation textarea {
-    color: #e8ede9;
-    background: #1a241e;
-    border-color: #8fa095;
+    color: #f5e6ec;
+    background: #2a1b22;
+    border-color: #a3808f;
   }
 
   /* boutons menu : seulement en mobile*/
   @media (max-width: 47.99em) {
     .menu a {
-      background: #1a241e;
-      border-color: #3a5a47;
+      background: #2a1b22;
+      border-color: #5c3a4a;
     }
   }
 }
